@@ -136,7 +136,6 @@ footer {
     border-radius: 5px;
 }
 
-
 .menu-toggle {
     display: none;
     border: none;
@@ -167,6 +166,7 @@ footer {
 .menu-toggle.open .bar:nth-child(3) {
     transform: rotate(-45deg) translate(5px, -5px);
 }
+
 
 @media (max-width: 640px) {
     .nav ul {

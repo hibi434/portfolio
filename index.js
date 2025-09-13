@@ -7,10 +7,4 @@
         toggleButton.classList.toggle('open'); 
     });
 
-    document.querySelectorAll('.nav ul li a').forEach(link => {
-        link.addEventListener('click', () => {
-            navMenu.classList.remove('show');
-            toggleButton.classList.remove('open');
-        });
-    });
 
